@@ -43,9 +43,7 @@ Building scalable web applications with the MERN Stack, Java, and AI while conti
 - Student Dashboard
 - Secure File Upload
 
-🔗 **GitHub:** *Add Link*
 
-🔗 **Live Demo:** *Add Link*
 
 ---
 
@@ -60,9 +58,7 @@ Building scalable web applications with the MERN Stack, Java, and AI while conti
 - Secure Authentication
 - Analytics Dashboard
 
-🔗 **GitHub:** *Add Link*
 
-🔗 **Live Demo:** *Add Link*
 
 ---
 
